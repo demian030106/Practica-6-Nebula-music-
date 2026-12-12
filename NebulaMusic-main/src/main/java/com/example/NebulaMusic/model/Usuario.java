@@ -1,7 +1,6 @@
 package com.example.NebulaMusic.model;
 
 public class Usuario {
-
     private String nombre;
     private String correo;
     private String contrasenia;
@@ -12,19 +11,16 @@ public class Usuario {
     private String chk_terminos;
     private String comentarios;
 
-    public Usuario() {
-    }
-
-    public Usuario(String nombre, String correo, String contrasenia, String txt_pseudonimo, String rad_genero, String sel_suscripcion, String fechaNacimiento, String chk_terminos, String comentarios) {
-        this.nombre = nombre;
-        this.correo = correo;
-        this.contrasenia = contrasenia;
-        this.txt_pseudonimo = txt_pseudonimo;
-        this.rad_genero = rad_genero;
-        this.sel_suscripcion = sel_suscripcion;
+    public Usuario(String fechaNacimiento, String comentarios, String chk_terminos, String sel_suscripcion, String rad_genero, String txt_pseudonimo, String contrasenia, String correo, String nombre) {
         this.fechaNacimiento = fechaNacimiento;
-        this.chk_terminos = chk_terminos;
         this.comentarios = comentarios;
+        this.chk_terminos = chk_terminos;
+        this.sel_suscripcion = sel_suscripcion;
+        this.rad_genero = rad_genero;
+        this.txt_pseudonimo = txt_pseudonimo;
+        this.contrasenia = contrasenia;
+        this.correo = correo;
+        this.nombre = nombre;
     }
 
     public String getNombre() {
